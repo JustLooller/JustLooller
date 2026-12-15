@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Simone 👋
 
-<!--
-**JustLooller/JustLooller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack software engineer based in Palermo. I build enterprise systems in Java/Spring and Angular, and I like infrastructure and automation.
 
-Here are some ideas to get you started:
+## What I work with
+- **Backend:** Java, Spring Boot, Kafka, PostgreSQL, Redis
+- **Frontend:** Angular, TypeScript, React
+- **Infra:** Docker, Kubernetes, Proxmox, CI/CD
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+- [home-lab](link): Docker-based self-hosted infrastructure on Proxmox
+
+## Contact
+[LinkedIn](https://linkedin.com/in/giambro)
