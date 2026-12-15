@@ -8,7 +8,7 @@ Full-stack software engineer based in Palermo. I build enterprise systems in Jav
 - **Infra:** Docker, Kubernetes, Proxmox, CI/CD
 
 ## Selected projects
-- [home-lab](link): Docker-based self-hosted infrastructure on Proxmox
+- [home-lab](https://github.com/JustLooller/homelab): Docker-based self-hosted infrastructure on Proxmox
 
 ## Contact
 [LinkedIn](https://linkedin.com/in/giambro)
